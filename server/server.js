@@ -16,10 +16,10 @@ const app = express()
 await connectDB()
 await connectCloudinary()
 
-// Middlewares
 app.use(cors({
   origin: [
-    "http://localhost:5173"
+    "http://localhost:5173",
+    "https://course-forge-lms-ozer.vercel.app"
   ],
   credentials: true
 }))
